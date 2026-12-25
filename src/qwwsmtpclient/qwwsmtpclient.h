@@ -45,8 +45,6 @@ class QwwSmtpClientPrivate;
 */
 class QwwSmtpClient : public QObject {
     Q_OBJECT
-    Q_FLAGS(Options);
-    Q_FLAGS(AuthModes);
 
 public:
     explicit QwwSmtpClient(QObject *parent = nullptr);
@@ -55,8 +53,10 @@ public:
     Q_ENUM(State);
     enum Option { NoOptions = 0, StartTlsOption, SizeOption, PipeliningOption, EightBitMimeOption, AuthOption };
     Q_DECLARE_FLAGS ( Options, Option );
+    Q_FLAG(Options);
     enum AuthMode { AuthNone = 0, AuthAny = 1, AuthPlain = 2, AuthLogin = 4 };
     Q_DECLARE_FLAGS ( AuthModes, AuthMode );
+    Q_FLAG(AuthModes);
     void setLocalName(const QString &ln);
     void setLocalNameEncrypted(const QString &ln);
 
