@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-24 17:52+0300\n"
+"PO-Revision-Date: 2026-12-29 19:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1885,7 +1885,7 @@ msgstr "Ağ Bağlantısı"
 #: src/Gui/SettingsDialog.cpp:701
 msgctxt "Gui::ImapPage|"
 msgid "Local Process"
-msgstr "Yerel İşlem"
+msgstr "Yerel Süreç"
 
 #: src/Gui/SettingsDialog.cpp:703
 msgctxt "Gui::ImapPage|"
@@ -1923,7 +1923,7 @@ msgstr ""
 #: src/Gui/SettingsDialog.cpp:902
 msgctxt "Gui::ImapPage|"
 msgid "The IMAP server hostname is missing here"
-msgstr "Burada IMAP sunucusun adı eksik"
+msgstr "Burada IMAP sunucusunun adı eksik"
 
 #: src/Gui/SettingsDialog.cpp:908
 msgctxt "Gui::ImapPage|"
@@ -2252,7 +2252,7 @@ msgstr "IMAP sunucusunun adı"
 #: src/Gui/SettingsImapPage.ui:78
 msgctxt "ImapPage|"
 msgid "This is the name of the IMAP server that Trojitá should connect to."
-msgstr "Trojitá’nın bağlanacağı IMAP sunucusun adı"
+msgstr "Trojitá’nın bağlanacağı IMAP sunucusunun adı"
 
 #: src/Gui/SettingsImapPage.ui:88
 msgctxt "ImapPage|"
@@ -2430,7 +2430,7 @@ msgstr ""
 #: src/Gui/SettingsImapPage.ui:256
 msgctxt "ImapPage|"
 msgid "Extension &Blacklist"
-msgstr "&Eklenti ve Engelleme listesi"
+msgstr "Engellenen &Uzantılar"
 
 #: src/Gui/SettingsImapPage.ui:269
 msgctxt "ImapPage|"
@@ -2509,7 +2509,7 @@ msgstr "&Kapı"
 #: src/Gui/SettingsOutgoingPage.ui:86
 msgctxt "OutgoingPage|"
 msgid "&Authenticate"
-msgstr "&Yetkilendir"
+msgstr "Kimlik &Doğrula"
 
 #: src/Gui/SettingsOutgoingPage.ui:103
 msgctxt "OutgoingPage|"
@@ -2856,7 +2856,7 @@ msgstr "Kontrol+M"
 #: src/Gui/Window.cpp:267
 msgctxt "Gui::MainWindow|"
 msgid "Exp&unge"
-msgstr "&Çıkar"
+msgstr "&Temizle"
 
 #: src/Gui/Window.cpp:267
 msgctxt "Gui::MainWindow|"
@@ -3259,12 +3259,12 @@ msgstr "&Okunan İletileri Gizle"
 #: src/Gui/Window.cpp:588
 msgctxt "Gui::MainWindow|"
 msgid "&Compact"
-msgstr "&Sıkıştır"
+msgstr "&Derli Toplu"
 
 #: src/Gui/Window.cpp:592
 msgctxt "Gui::MainWindow|"
 msgid "&Wide"
-msgstr "&Genişlik"
+msgstr "&Geniş"
 
 #: src/Gui/Window.cpp:595
 msgctxt "Gui::MainWindow|"
@@ -3466,7 +3466,7 @@ msgstr "Kimlik Doğrulama Gerekiyor"
 msgctxt "Gui::MainWindow|"
 msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
 msgstr ""
-"<p>Lütfen <b>%2</b> üzerindeki <b>%1</b>kullanıcısı için IMAP parolası "
+"<p>Lütfen <b>%2</b> üzerindeki <b>%1</b> kullanıcısı için IMAP parolası "
 "belirtin:</p>"
 
 #: src/Gui/Window.cpp:1556
@@ -4689,7 +4689,7 @@ msgstr "İletiler indiriliyor"
 #: src/Imap/Tasks/GenUrlAuthTask.cpp:87
 msgctxt "Imap::Mailbox::GenUrlAuthTask|"
 msgid "Obtaining authentication token"
-msgstr "Yetkilendirme anahtarı belirleniyor"
+msgstr "Kimlik doğrulama jetonu alınıyor"
 
 #: src/Imap/Tasks/IdTask.cpp:67
 msgctxt "Imap::Mailbox::IdTask|"
@@ -4889,7 +4889,7 @@ msgid ""
 "Authentication failed.  This often happens due to bad password or wrong user "
 "name."
 msgstr ""
-"&Kimlik denetimi başarısız. Bu sıkça yanlış parola ve kullanıcı adı "
+"Kimlik doğrulama başarısız. Bu sıkça yanlış parola ve kullanıcı adı "
 "nedeniyle oluşur."
 
 #: src/Imap/Tasks/OpenConnectionTask.cpp:307
@@ -5631,7 +5631,7 @@ msgid ""
 "%1\n"
 "<p>Would you like to connect and remember the new certificate?</p>"
 msgstr ""
-"<p>SSL için kamusal anahtar sertifikası değişti. Bu durum, yalnızca uzak "
+"<p>SSL için genel anahtar sertifikası değişti. Bu durum, yalnızca uzak "
 "sunucuda güvenlik açığı varsa oluşur. Sisteminiz böyle bir sertifikayı "
 "herhangi bir şekilde kabul etmeye ayarlıdır.</p>\n"
 "%1\n"
@@ -5653,7 +5653,7 @@ msgid ""
 "%2\n"
 "<p>Would you like to connect anyway and remember the new certificate?</p>"
 msgstr ""
-"<p>Son seferden sonra IMAP sunucusunun SSL için kamusal anahtar sertifikası "
+"<p>Son seferden sonra IMAP sunucusunun SSL için genel anahtar sertifikası "
 "değişti ve sisteminiz yeni sertifikanın gerçek olduğuna inanmıyor.</p>\n"
 "%1\n"
 "%2\n"
