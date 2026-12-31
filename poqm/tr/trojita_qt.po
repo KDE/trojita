@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-29 19:58+0300\n"
+"PO-Revision-Date: 2026-12-30 16:47+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1395,7 +1395,7 @@ msgstr ""
 "Bu posta kutusunda arama yapmak için metin yazın. Soldaki simge arama "
 "seçeneğini sınırlamak için kullanılabilir (adreslerde mi yoksa ileti "
 "gövdesinde mi barındırılıyor gibi).<br/><hr/>RFC3501 okumuş olan uzmanlar  "
-"<code>:=</code> önek ve ham IMAP kipine geçmek için kullanabilir."
+"<code>:=</code> ön ek ve ham IMAP kipine geçmek için kullanabilir."
 
 #: src/Gui/MessageListWidget.cpp:57
 msgctxt "Gui::MessageListWidget|"
